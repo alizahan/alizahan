@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ali Zahan Pranto
 
 Welcome to my GitHub profile!  
-I am an **ISTQB® CERTIFIED QA ENGINEER** with over 5 years of professional experience in quality assurance, software testing, and process improvement.
+I am an **ISTQB® CERTIFIED QA ENGINEER** with over 6 years of professional experience in quality assurance, software testing, and process improvement.
 
 ---
 
